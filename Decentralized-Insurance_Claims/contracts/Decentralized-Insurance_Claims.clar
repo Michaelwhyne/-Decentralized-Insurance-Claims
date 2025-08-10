@@ -105,7 +105,6 @@
     (ok amount)
   )
 )
-
 ;; Add authorized assessor
 (define-public (add-assessor (assessor principal))
   (begin
