@@ -82,7 +82,6 @@
     (match burn-height
       hash burn-block-height
       u0)))
-
 ;; Update current time (can be called by anyone to sync)
 (define-public (update-time)
   (let ((new-time (get-current-time)))
