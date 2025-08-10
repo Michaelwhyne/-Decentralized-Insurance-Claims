@@ -192,7 +192,6 @@
 )
 
 ;; Claim management functions
-
 ;; Submit an insurance claim
 (define-public (submit-claim 
   (policy-id uint)
@@ -238,7 +237,6 @@
     )
   )
 )
-
 ;; Process claim (approve or reject) - only by assessors
 (define-public (process-claim (claim-id uint) (approve bool))
   (let
