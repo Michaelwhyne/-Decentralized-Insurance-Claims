@@ -171,7 +171,6 @@
     )
   )
 )
-
 ;; Cancel policy (only by policy holder)
 (define-public (cancel-policy (policy-id uint))
   (let
