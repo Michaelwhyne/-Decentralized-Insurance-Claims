@@ -288,7 +288,6 @@
     )
   )
 )
-
 ;; Emergency function to expire old policies
 (define-public (expire-policy (policy-id uint))
   (let
