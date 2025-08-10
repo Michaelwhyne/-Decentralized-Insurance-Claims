@@ -73,7 +73,6 @@
 
 ;; Policy holders list
 (define-map policy-holders principal (list 100 uint))
-
 ;; Initialize contract with owner as first assessor
 (map-set assessors CONTRACT-OWNER true)
 
