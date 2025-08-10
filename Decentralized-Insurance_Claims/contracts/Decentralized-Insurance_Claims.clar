@@ -124,7 +124,6 @@
 )
 
 ;; Policy management functions
-
 ;; Create a new insurance policy
 (define-public (create-policy 
   (premium uint)
