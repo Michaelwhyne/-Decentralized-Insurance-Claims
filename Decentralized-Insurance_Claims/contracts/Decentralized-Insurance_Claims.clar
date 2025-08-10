@@ -96,7 +96,6 @@
       stored-time)))
 
 ;; Admin functions
-
 ;; Add funds to the contract
 (define-public (fund-contract (amount uint))
   (begin
